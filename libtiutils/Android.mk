@@ -22,8 +22,8 @@ LOCAL_C_INCLUDES += \
         kernel/android-2.6.29/include \
 	frameworks/base/include/utils \
 	bionic/libc/include \
-	hardware/ti/omap4xxx/domx/omx_core/inc \
-	hardware/ti/omap4xxx/domx/mm_osal/inc
+	hardware/ti/omap4/domx/omx_core/inc \
+	hardware/ti/omap4/domx/mm_osal/inc
 	
 LOCAL_CFLAGS += -fno-short-enums 
 
